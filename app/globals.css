@@ -74,4 +74,13 @@
 body {
   background: var(--background);
   color: var(--foreground);
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.selectable {
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  user-select: text;
 }

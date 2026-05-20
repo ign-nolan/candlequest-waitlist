@@ -63,7 +63,7 @@ export default function Home() {
               <span className="block">Start leveling up.</span>
             </h1>
 
-            <p className="mt-6 max-w-lg font-sans text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
+            <p className="selectable mt-6 max-w-lg font-sans text-sm font-medium leading-relaxed text-[var(--muted)] sm:text-base">
               The trading journal that turns discipline into a game
             </p>
 
@@ -108,7 +108,7 @@ export default function Home() {
                   <h2 className="mt-6 font-mono text-2xl uppercase leading-snug tracking-wider text-amber-50 md:text-3xl">
                     {section.heading}
                   </h2>
-                  <p className="mt-4 font-sans text-base leading-relaxed text-amber-50/70 md:text-lg">
+                  <p className="selectable mt-4 font-sans text-base leading-relaxed text-amber-50/70 md:text-lg">
                     {section.body}
                   </p>
                 </div>

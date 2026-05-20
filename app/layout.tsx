@@ -24,7 +24,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "CandleQuest — Join the Waitlist",
   description:
-    "The gamified trading journal for prop firm traders. Stop blowing accounts. Start leveling up.",
+    "The trading journal that turns discipline into a game. Join the waitlist.",
 };
 
 export default function RootLayout({
