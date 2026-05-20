@@ -48,10 +48,10 @@ export function WaitlistForm() {
         required
         placeholder="your@email.com"
         disabled={state === "submitting"}
-        className="w-full border border-[var(--border-subtle)] bg-black/40 px-4 py-3 font-mono text-sm text-[var(--cream)] placeholder:font-mono placeholder:text-[var(--muted)] outline-none transition-colors focus:border-[var(--gold)] disabled:opacity-60"
+        className="w-full border border-[var(--border-subtle)] bg-black/40 px-4 py-3 font-sans text-sm text-[var(--cream)] placeholder:font-sans placeholder:text-[var(--muted)] outline-none transition-colors focus:border-[var(--gold)] disabled:opacity-60"
       />
 
-      <label className="group flex cursor-pointer items-center gap-3 font-mono text-xs text-[var(--muted)] opacity-80 sm:text-sm">
+      <label className="group flex cursor-pointer items-center gap-3 font-sans text-xs text-[var(--muted)] opacity-80 sm:text-sm">
         <input
           type="checkbox"
           name="wants_updates"
@@ -84,7 +84,7 @@ export function WaitlistForm() {
       <button
         type="submit"
         disabled={state === "submitting"}
-        className="w-full bg-[var(--gold)] px-4 py-3 font-mono text-sm font-bold uppercase tracking-wider text-[#0a0a0a] transition-opacity hover:opacity-90 disabled:animate-pulse disabled:cursor-not-allowed disabled:opacity-70"
+        className="w-full bg-[var(--gold)] px-4 py-3 font-sans text-sm font-bold uppercase tracking-wider text-[#0a0a0a] transition-opacity hover:opacity-90 disabled:animate-pulse disabled:cursor-not-allowed disabled:opacity-70"
       >
         {state === "submitting" ? "Joining..." : "Join Waitlist"}
       </button>

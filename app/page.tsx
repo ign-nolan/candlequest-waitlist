@@ -119,7 +119,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t border-white/5 px-6 py-8">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 font-mono text-xs text-[var(--muted)] sm:flex-row">
+        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 font-sans text-xs text-[var(--muted)] sm:flex-row">
           <span className="font-bold tracking-[0.3em] text-[var(--gold)]">
             CANDLEQUEST
           </span>
